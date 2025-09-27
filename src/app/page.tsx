@@ -1,4 +1,4 @@
-import InfiniteGallery from "@/components/InfiniteGallery"
+import InfiniteGallery from "@/app/components/InfiniteGallery"
 
 export default function Home() {
   const sampleImages = [
@@ -6,9 +6,9 @@ export default function Home() {
     { src: "/2.webp", alt: "Image 2" },
     { src: "/3.webp", alt: "Image 3" },
     { src: "/4.webp", alt: "Image 4" },
-    { src: "/5.webp", alt: "Image 5" },
-    { src: "/6.webp", alt: "Image 6" },
-    { src: "/7.webp", alt: "Image 7" },
+    { src: "/5.png", alt: "Image 5" },
+    { src: "/6.jpg", alt: "Image 6" },
+    { src: "/7.jpg", alt: "Image 7" },
     { src: "/8.webp", alt: "Image 8" },
   ]
 
